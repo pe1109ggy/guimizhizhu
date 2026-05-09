@@ -1,0 +1,33 @@
+{
+  "description": "角色结构骨架。后续按章节补充状态快照，避免静态百科式剧透。",
+  "fields": {
+    "id": "角色唯一 ID",
+    "name": "当前最常用公开名",
+    "aliases": [
+      "别名/代号"
+    ],
+    "firstAppearanceChapter": "首次登场章节号",
+    "tags": [
+      "主角",
+      "塔罗会",
+      "值夜者"
+    ],
+    "snapshots": [
+      {
+        "startChapter": 1,
+        "endChapter": 20,
+        "publicSummary": "截至该章节段可以公开展示的安全摘要",
+        "status": "alive | missing | dead | unknown",
+        "organizationIds": [
+          "organization-id"
+        ],
+        "pathwayId": "pathway-id or unknown",
+        "sequence": "number or unknown",
+        "keyMemories": [
+          "一条到两条短回忆点"
+        ]
+      }
+    ]
+  },
+  "items": []
+}

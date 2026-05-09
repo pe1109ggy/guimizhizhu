@@ -1,0 +1,19 @@
+{
+  "description": "22 条途径结构骨架。重点记录每个序列和途径信息的首次公开章节。",
+  "fields": {
+    "id": "途径唯一 ID",
+    "name": "途径名称",
+    "revealChapter": "该途径首次明确公开的章节",
+    "sequences": [
+      {
+        "number": 9,
+        "name": "序列名",
+        "revealChapter": 1
+      }
+    ],
+    "representatives": [
+      "character-id"
+    ]
+  },
+  "items": []
+}

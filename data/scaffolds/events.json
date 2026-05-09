@@ -1,0 +1,20 @@
+{
+  "description": "事件结构骨架。每条事件都应带章节范围和防剧透安全摘要。",
+  "fields": {
+    "id": "事件唯一 ID",
+    "title": "事件名",
+    "startChapter": 1,
+    "endChapter": 3,
+    "spoilerSafeSummary": "截至当前章节段可以公开展示的摘要",
+    "characterIds": [
+      "character-id"
+    ],
+    "organizationIds": [
+      "organization-id"
+    ],
+    "pathwayIds": [
+      "pathway-id"
+    ]
+  },
+  "items": []
+}

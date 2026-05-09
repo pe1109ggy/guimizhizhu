@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>诡秘档案 | 《诡秘之主》辅助阅读原型</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <div class="brand-mark">CW</div>
+          <div>
+            <p class="eyebrow">Chapter-Aware Archive</p>
+            <h1>诡秘档案</h1>
+          </div>
+        </div>
+
+        <label class="search-shell">
+          <span>全局搜索</span>
+          <input id="global-search" type="search" placeholder="搜索角色、神灵、途径、组织、事件" />
+        </label>
+
+        <div class="progress-panel">
+          <div>
+            <p class="eyebrow">当前阅读进度</p>
+            <strong id="progress-label">第 120 章</strong>
+          </div>
+          <div class="progress-actions">
+            <input id="chapter-range" type="range" min="1" max="1394" value="120" />
+            <div class="chapter-input-row">
+              <input id="chapter-input" type="number" min="1" max="1394" value="120" />
+              <button id="strict-mode-toggle" class="ghost-button" type="button">严格防剧透</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="main-layout">
+        <aside class="sidebar">
+          <nav class="nav-list">
+            <button class="nav-item active" data-view="home">首页</button>
+            <button class="nav-item" data-view="characters">角色</button>
+            <button class="nav-item" data-view="pathways">途径与序列</button>
+            <button class="nav-item" data-view="world">世界观</button>
+            <button class="nav-item" data-view="review">章节回顾</button>
+            <button class="nav-item" data-view="settings">设置</button>
+          </nav>
+
+          <section class="side-card">
+            <p class="eyebrow">最近查看</p>
+            <div id="recent-characters" class="mini-stack"></div>
+          </section>
+
+          <section class="side-card">
+            <p class="eyebrow">原型说明</p>
+            <p class="muted">
+              这是一版静态交互稿，示例数据只用于验证“按章节过滤信息”的产品方向。
+            </p>
+          </section>
+        </aside>
+
+        <main class="content-area">
+          <section id="search-results" class="search-results hidden"></section>
+
+          <section id="view-home" class="view active"></section>
+          <section id="view-characters" class="view"></section>
+          <section id="view-pathways" class="view"></section>
+          <section id="view-world" class="view"></section>
+          <section id="view-review" class="view"></section>
+          <section id="view-settings" class="view"></section>
+        </main>
+      </div>
+    </div>
+
+    <script src="./site-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

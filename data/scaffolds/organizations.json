@@ -1,0 +1,24 @@
+{
+  "description": "组织结构骨架。记录首次出现章节和阶段性公开信息。",
+  "fields": {
+    "id": "组织唯一 ID",
+    "name": "组织名",
+    "firstMentionChapter": 1,
+    "tags": [
+      "官方",
+      "教会",
+      "隐秘组织"
+    ],
+    "snapshots": [
+      {
+        "startChapter": 1,
+        "endChapter": 30,
+        "publicSummary": "截至该章节段可公开展示的组织说明",
+        "relatedCharacterIds": [
+          "character-id"
+        ]
+      }
+    ]
+  },
+  "items": []
+}
